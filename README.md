@@ -6,7 +6,7 @@ For years, Unisoc SoCs were considered un-overclockable due to locked TrustZone 
 
 ---
 
-## 📊 Benchmark Results (AnTuTu v10)
+## 📊 Benchmark Results (AnTuTu v12)
 
 This mod unlocks real hardware PLL multipliers (`MPLL0` / `MPLL1`) rather than spoofing `sysfs` values — verified directly via hardware counters in **CPU Throttling Test**:
 * **Big Cores (2x Cortex-A75):** `1.61 GHz` ➡️ **`2.21 GHz`** (`+600 MHz`)
