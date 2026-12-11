@@ -44,7 +44,7 @@ Modifying standard Linux `opp-table` nodes alone on Unisoc only changes core vol
 Connect your powered-off device while holding the Volume button to enter `SPRD U2S Diag` mode and back up critical partitions:
 ```bash
 spd_dump --wait 300 exec_addr 0x65015f08 fdl fdl1-sign.bin 0x65000800 fdl fdl2-sign.bin 0x9efffe00 exec \
-  r nvdata r prodnv r persist r vendor_boot reset
+  r vendor_boot reset
 ```
 *(Erasing `nvdata` or `prodnv` without a backup will wipe your IMEI and baseband calibration).*
 
