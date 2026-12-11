@@ -1,10 +1,5 @@
 # 🚀 Unisoc T606 (`ums9230` / `qogirl6`) Hardware Overclock
 
-[![Platform](https://shields.io)]()
-[![Device](https://shields.io)]()
-[![AnTuTu](https://shields.io)]()
-[![License](https://shields.io)]()
-
 A low-level hardware overclocking mod for **Unisoc T606 (`qogirl6`)** devices, tested and verified on **Infinix HOT 30i (X669D)**.
 
 For years, Unisoc SoCs were considered un-overclockable due to locked TrustZone (`tos`/`sml`) firmware and strict eFuse binning checks. Reverse-engineering the stock firmware revealed that **Unisoc T606, T612, and T616 share the exact same 12nm silicon (`ums9230`)**, and the stock Device Tree already contains factory **T616 Overdrive** clock matrices that are artificially capped at 1.61 GHz via chip ID binning.
